@@ -1,0 +1,7 @@
+{
+  "name": "cuit-autologin",
+  "version": "1.0.4",
+  "private": true,
+  "scripts": { "test": "node --test tests/content.test.js" },
+  "devDependencies": { "playwright-core": "1.60.0" }
+}

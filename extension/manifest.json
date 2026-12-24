@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "成信大校园网自动登录",
+  "version": "1.0.4",
+  "description": "在校园网认证页面自动填写并完成两步登录",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "options_page": "options.html",
+  "action": { "default_popup": "options.html" },
+  "content_scripts": [
+    {
+      "matches": ["http://10.254.241.66/*", "https://10.254.241.66/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
